@@ -1,0 +1,8 @@
+venvrecuperatorio/
+__pycache__/
+*.pyc
+
+modelo_upds.h5
+
+.vscode/
+.idea/
